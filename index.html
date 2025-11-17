@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+    
+</head>
+<body>
+    <header>
+        <table border="0">
+            <tr>
+                <td width="1150"><h1>Royal Dashboard</h1></td>
+                <td><input type="text" size="38"></td>
+            </tr>
+        </table>
+    </header>
+    <main>
+        <div class="box1">
+            <ul>
+                <li><a href=""><h4>Home</h4></a></li>
+                <li><a href="" onclick="document.getElementById('mahasiswa').textContent='Selamat Datang, Rizq Abyyi Lubis'; return false;"><h4>Mahasiswa</h4></a></li>
+                <li><a href="" onclick="document.getElementById('kelas').textContent='Kelas SI-3H'; return false;"><h4>Kelas</h4></a></li>
+                <li><a href=""><h4>Aktifitas</h4></a></li>
+                <li><a href=""><h4>Statistik</h4></a></li>
+                <li><a href=""><h4>Dokumen</h4></a></li>
+                <li><a href="" class="setting"><h4>Settings</h4></a></li>
+                <li><a href="" class="signout"><h4>Sign Out</h4></a></li>
+            </ul>
+        </div>
+        <div class="box2">
+            <div class="opening">
+                <h1 class="mahasiswa" id="mahasiswa">Selamat Datang, Nama Mahasiswa</h1>
+                <h1 class="kelas" id="kelas">Kelas SI-3X</h1>
+                <p>Kamu memiliki Statistik, 3 Program Kelas, 4 Aktifitas Selanjutnya dan 3 Lampiran Dokumen yang ada pada aplikasi ini.</p>
+            </div>
+            <div class="foto">
+               <img src="me.jpg" alt="">
+            </div>
+        </div>
+        <div class="box3">
+            <p>Statistik Mahasiswa</p>
+            <img src="Chart.svg" alt="">
+        </div>
+        <div class="box4">
+            <p>Progress Kelas</p>
+            <div class="progress1">
+                    <h5>Matakuliah A</h5>
+                    <p class="pendaftar">78 Pendaftar</p>
+            </div>
+            <div class="progress2">
+                    <h5>Matakuliah B</h5>
+                    <p class="pendaftar">30 Pendaftar</p>
+            </div>
+            <div class="progress3">
+                    <h5>Matakuliah C</h5>
+                    <p class="pendaftar">40 Pendaftar</p>
+            </div>
+            <div class="progress4">
+                    <h5>Matakuliah D</h5>
+                    <p class="pendaftar">10 Pendaftar</p>
+            </div>
+        </div>
+        <div class="box5">
+            <p>Aktifitas Selanjutnya</p>
+            <div class="progress1">
+                    <h5>Perkuliahan Daring 1</h5>
+                    <p class="tanggal">Senin, 15 Januari 2025</p>
+            </div>
+            <div class="progress2">
+                    <h5>Perkuliahan Daring 2</h5>
+                    <p class="tanggal">Selasa, 16 Januari 2025</p>
+            </div>
+            <div class="progress3">
+                    <h5>Perkuliahan Daring 3</h5>
+                    <p class="tanggal">Rabu, 17 Januari 2025</p>
+            </div>
+            <div class="progress4">
+                    <h5>Perkuliahan Daring 4</h5>
+                    <p class="tanggal">Kamis, 18 Januari 2025</p>
+            </div>
+        </div>
+        <div class="box6">
+            <p class="judul">Lampiran</p>
+            <div class="lampiran1">
+                    <p class="matkul"><strong>Lampiran Dokumen 1 - </strong>Matakuliah A | Tugas Bersama Perkuliahan Daring | <a href="">Lihat Dokumen</a></p>
+            </div>
+            <div class="lampiran2">
+                    <p class="matkul"><strong>Lampiran Dokumen 2 - </strong>Matakuliah B | Tugas Bersama Perkuliahan Daring | <a href="">Lihat Dokumen</a></p>
+            </div>
+            <div class="lampiran3">
+                    <p class="matkul"><strong>Lampiran Dokumen 3 - </strong>Matakuliah C | Tugas Bersama Perkuliahan Daring | <a href="">Lihat Dokumen</a></p>
+            </div>
+        </div>
+        <br>
+    </main>
+</body>
+</html>

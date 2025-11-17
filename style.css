@@ -1,0 +1,284 @@
+body {
+    background-color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+main {
+    grid-template-areas: 
+    'nav Main Main Main'
+    'nav aside section1 section2'
+    'nav footer footer footer';
+    padding: 0 30px;
+    grid-template-columns: 0.8fr 1.2fr 0.7fr 1fr;
+    display: grid;
+    grid-template-rows: 1.5fr 5fr 3fr;
+    height: 100vh;
+    gap: 10px;
+}
+
+div {
+    padding: 0;
+    font-size: 20px;
+    margin: 0;
+    border: 1px black;
+    background-color: rgb(31, 31, 175);
+}
+
+h1 {
+    color: rgb(0, 0, 85);
+    margin-left: 20px;
+    text-align: left;
+}
+
+.box1 {
+    grid-area: nav;
+    padding-top: 40px;
+    border-radius: 5px 5px;
+}
+
+.box1 ul {
+    padding: 0 0;
+    list-style-type: none;
+}
+
+.box1 li {
+    transition: all 0.2s ease;
+    margin-bottom: 20px;
+    border-radius: 5px;;
+}
+
+.box1 li:hover {
+    background-color: #00000088;
+}
+
+.box1 a {
+    align-items: center;
+    color: white;
+    padding: 0 100px;  
+    text-decoration: none;
+    display: flex;
+}
+
+.box1 .setting{
+    color: rgb(93, 216, 253);
+}
+
+.box1 .signout{
+    color: rgb(252, 122, 122);
+}
+
+.box2 {
+    padding-bottom: 15px;
+    padding-top: 30px;
+    grid-area: Main;
+    border-radius: 5px 5px;
+}
+
+.box2 .opening {
+    width: 60%;
+    float: left;
+    border-radius: 5px 5px;
+}
+
+.box2 .mahasiswa {
+    color: white;
+}   
+
+.box2 .kelas {
+    color: white;
+}
+
+.box2 h1 {
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.box2 p {
+    font-size: 90%;
+    color: rgb(223, 223, 223);
+}
+
+.box2 h1,p {
+    margin-left: 40px;
+    text-align: left;
+}
+
+.box2 .foto {
+    border-radius: 5px 5px;
+    flex-shrink: 0;
+}
+
+.box2 img {
+    border: 1px white;
+    margin-top: 40px;
+    margin-left: 100px;
+    object-fit: contain;
+    width: 100px;
+    border-radius: 50px;
+    height: 100px;
+}
+
+.box3 {
+    border-radius: 5px 5px;
+    grid-area: aside;
+    background-color: white;
+}
+
+.box3 p {
+    margin-bottom: 60px;
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+.box3 img {
+    float: left;
+    margin: 0 0 30px 30px;
+}
+
+.box4 {
+    border-radius: 5px 5px;
+    width: auto;
+    grid-area: section1;
+    background-color: white;
+}
+
+.box4 p {
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.box4 h5 {
+    margin: 0;
+    padding: 20px 0 0 20px;
+    text-align: left;
+    gap: 10px;
+    display: flex;
+}
+
+.box4 .pendaftar {
+    font-weight: 500;
+    text-align: left;
+    margin: 0;
+    padding: 5px 0 20px 20px;
+    gap: 0;
+    font-size: 15px;
+    color: #2f5ef8;
+}
+
+.box4 .progress1 {
+    background-color: aliceblue;
+    margin: 10px 20px;
+    border-radius: 10px;    
+}
+
+.box4 .progress2 {
+    background-color: aliceblue;
+    margin: 10px 20px;
+    border-radius: 10px;    
+}
+
+.box4 .progress3 {
+    background-color: aliceblue;
+    margin: 10px 20px;
+    border-radius: 10px;    
+}
+
+.box4 .progress4 {
+    background-color: aliceblue;
+    margin: 10px 20px;
+    border-radius: 10px;    
+}
+
+.box5 {
+    border-radius: 5px 5px;
+    grid-area: section2;
+    width: auto;
+    background-color: white;
+}
+
+.box5 p {
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.box5 h5 {
+    padding: 20px 0 0 20px;
+    margin: 0;
+    text-align: left;
+    display: flex;
+    gap: 10px;
+}
+
+.box5 .tanggal {
+    padding: 5px 0 20px 20px;
+    font-size: 15px;
+    text-align: left;
+    gap: 0;
+    color: #2f5ef8;
+    margin: 0;
+}
+
+.box5 .progress1 {
+    border-radius: 10px;    
+    margin: 10px 20px;
+    background-color: aliceblue;
+}
+
+.box5 .progress2 {
+    border-radius: 10px;    
+    margin: 10px 20px;
+    background-color: aliceblue;
+}
+
+.box5 .progress3 {
+    border-radius: 10px;    
+    margin: 10px 20px;
+    background-color: aliceblue;
+}
+
+.box5 .progress4 {
+    border-radius: 10px;    
+    margin: 10px 20px;
+    background-color: aliceblue;
+}
+
+.box6 {
+    grid-area: footer;
+    border-radius: 5px 5px;
+    background-color: white;
+    width: auto;
+}
+
+.box6 .lampiran1 {
+    background-color: aliceblue;
+    border-radius: 10px;    
+    margin: 10px 20px;
+}
+
+.box6 .lampiran2 {
+    background-color: aliceblue;
+    border-radius: 10px;    
+    margin: 10px 20px;
+}
+
+.box6 .lampiran3 {
+    background-color: aliceblue;
+    border-radius: 10px;    
+    margin: 10px 20px;
+}
+
+.box6 .judul {
+    margin-left: 30px;
+    font-weight: bold;
+}
+
+.box6 .matkul {
+   padding: 20px 0 30px 10px;
+}
+
+.box6 a {
+    margin-left: 20px;
+    font-weight: 600;
+    color: blue;
+}
